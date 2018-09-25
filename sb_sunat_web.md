@@ -5,6 +5,9 @@
 ## data : 
 ## hoc :  
 ## scenes :  
+>contiene las paginas web distribuidas en diferentes subcarpetas
+***
+>contiene el archivo js Private.js el cual contiene las rutas que seran renderizadas
 ## services : 
 >contiene una subcarpeta llamada 'data' la cual contiene archivos json con informacion de prueba
 ***
