@@ -1,4 +1,9 @@
 # estructura del proyecto
 
-### la logica del proyecto se encuentra en la carpeta 'src' 
+### el codigo del proyecto se encuentra en la carpeta 'src' la cual contiene la siguientes subcarpetas y archivos:
+## components :
+## data : 
+## hoc :  
+## scenes :  
+## services :  
 
