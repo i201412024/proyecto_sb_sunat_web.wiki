@@ -29,7 +29,7 @@
 ## logo.svg : 
 >imagen que se importa en el archivo App.js pero que no es utilizada
 ## registerServiceWorker.js :
->
+>tiene la funcion de actualizar el navegagor por cada actualizacion que se realize
 
 
 
