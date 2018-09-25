@@ -1,9 +1,13 @@
 # estructura del proyecto
 
 ### el codigo del proyecto se encuentra en la carpeta 'src' la cual contiene la siguientes subcarpetas y archivos:
+***
 ## components :
+>contiene los componentes reutilizables de la aplicacion web estos a su ves importan a otros componentes entre los cuales esta el componente de 'services' lo que permitira relizar peticiones http a cada componente
 ## data : 
+>cotiene archivos js que por ahora no tienen niguna funcion en el proyecto
 ## hoc :  
+>contiene archivos js que por ahora no tienen ninguna funcion en el proyecto
 ## scenes :  
 >contiene las paginas web distribuidas en diferentes subcarpetas
 ***
