@@ -35,5 +35,11 @@
 ***
 ***
 ***
+***
+***
+
 # creacion de branch , hacer commit y merge al proyecto 
+
+###creacion de un branch
+>para crear un nueva rama se tiene que estar dentro del directorio del proyecto y ejecutar en la consola el siguiene comando 'git checkout -b nombreRama' el nombre del rama debe tener la siguiente estructura 
 
