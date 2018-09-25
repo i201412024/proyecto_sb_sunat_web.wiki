@@ -5,7 +5,7 @@
 ## components :
 >contiene los componentes reutilizables de la aplicacion web estos a su ves importan a otros componentes entre los cuales esta el componente de 'services' el cual permitira relizar peticiones http a cada componente
 ## data : 
->cotiene archivos js que por ahora no tienen niguna funcion en el proyecto
+>contiene archivos js que por ahora no tienen niguna funcion en el proyecto
 ## hoc :  
 >contiene archivos js que por ahora no tienen ninguna funcion en el proyecto
 ## scenes :  
