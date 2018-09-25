@@ -7,6 +7,7 @@
 ## scenes :  
 ## services : 
 >contiene carpeta contiene una subcarpeta llamada 'data' la cual contiene archivos json con informacion de prueba
+***
 >contiene archivos js por cada componente los cuales tienen la funcion de realizar operaciones de lectura , actualizacion, borrado y creacion al servidor 
 ## App.css : 
 > archivo css que se importa en el archivo 'App.js'
