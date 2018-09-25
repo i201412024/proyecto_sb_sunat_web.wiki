@@ -9,7 +9,7 @@
 ## hoc :  
 >contiene archivos js que por ahora no tienen ninguna funcion en el proyecto
 ## scenes :  
->contiene las paginas web distribuidas en diferentes subcarpetas
+>contiene las paginas web distribuidas en diferentes subcarpetas , cada pagina importa los componentes que necesita de la carpeta 'components' y otros modulos mas 
 ***
 >contiene el archivo js Private.js el cual contiene las rutas que seran renderizadas
 ## services : 
