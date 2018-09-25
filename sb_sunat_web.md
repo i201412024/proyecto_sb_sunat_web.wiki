@@ -11,7 +11,8 @@
 ## App.test.js :
 ## index.css :
 ## index.js :
-## logo.svg : >imagen que se importa en el archivo App.js pero que no es utilizada
+## logo.svg : 
+>imagen que se importa en el archivo App.js pero que no es utilizada
 ## registerServiceWorker.js :
 
 
