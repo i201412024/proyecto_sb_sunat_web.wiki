@@ -31,5 +31,9 @@
 ## registerServiceWorker.js :
 >tiene la funcion de actualizar el navegagor por cada actualizacion que se realize
 
-
+***
+***
+***
+***
+# creacion de branch , hacer commit y merge al proyecto 
 
